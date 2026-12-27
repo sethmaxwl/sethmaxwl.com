@@ -277,19 +277,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/internal-helpers@npm:^0.14.0":
-  version: 0.14.0
-  resolution: "@astrojs/internal-helpers@npm:0.14.0"
+"@astrojs/internal-helpers@npm:^0.14.1":
+  version: 0.14.1
+  resolution: "@astrojs/internal-helpers@npm:0.14.1"
   dependencies:
     "@types/hast": "npm:^3.0.5"
     "@types/mdast": "npm:^4.0.4"
     picomatch: "npm:^4.0.7"
     retext-smartypants: "npm:^6.2.0"
-    shiki: "npm:^4.6.0"
+    shiki: "npm:^4.6.1"
     smol-toml: "npm:^1.9.1"
     unified: "npm:^11.0.5"
     yaml: "npm:^2.9.1"
-  checksum: 10c0/180297aba85b993953e3d99ff32be00ceadbcf4c4f9b4ec52ad0914942511e5cd6688a111827c339ebe4644dd3a93022faf1fe5a605041a56acb67d3e20f4d61
+  checksum: 10c0/cff64bb24e98a31b94350d36c36dfbfe7ebe3e82a397d4e03af5b7b0b9eec0ad710279a2b43dff90672220ad955734a6f89eb0834b192b9ede5e152eace63585
   languageName: node
   linkType: hard
 
@@ -328,15 +328,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/markdown-satteri@npm:^0.5.0":
-  version: 0.5.0
-  resolution: "@astrojs/markdown-satteri@npm:0.5.0"
+"@astrojs/markdown-satteri@npm:^0.5.1":
+  version: 0.5.1
+  resolution: "@astrojs/markdown-satteri@npm:0.5.1"
   dependencies:
-    "@astrojs/internal-helpers": "npm:^0.14.0"
+    "@astrojs/internal-helpers": "npm:^0.14.1"
     "@astrojs/prism": "npm:^4.1.2"
     github-slugger: "npm:^2.0.0"
     satteri: "npm:^0.11.7"
-  checksum: 10c0/8154b44138167be9de998213fb422fde872c914db5e62d68dae644986c2fbb58f564b48edc951d1fef789238506a8e9c666022d90dc742ae9af587109efd6723
+  checksum: 10c0/c0b5781c10719869690b4c394e4596a47ea91ea85b6d0acc82fac5c6af58a5a3d2b49052e9f72789e774ab7ff064540d1e6b0ab61bf3ed4ad0261e08b2c429fb
   languageName: node
   linkType: hard
 
@@ -360,13 +360,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/runtime@npm:^0.1.4":
-  version: 0.1.4
-  resolution: "@astrojs/runtime@npm:0.1.4"
+"@astrojs/runtime@npm:^0.1.5":
+  version: 0.1.5
+  resolution: "@astrojs/runtime@npm:0.1.5"
   dependencies:
     "@oslojs/encoding": "npm:^1.1.0"
     clsx: "npm:^2.1.1"
-  checksum: 10c0/d749b79086cb5919a1bd71e09810453863d44b3daf32222d04e5acacdb41b3b682dbe779a2cefd3c2dae89623a69d1ce7d1c3918c86caf3b2c39c58f4100e153
+  checksum: 10c0/4fbc2d5482becf5e51c734261ec1165c222d08fe2d887b35d62d811e38fd05cbcea322cc3cfdd9f3ddec0a56db85ab1a4f98f5faec03774f8998b170811281a0
   languageName: node
   linkType: hard
 
@@ -392,22 +392,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/vite-plugin-astro@npm:^0.1.6":
-  version: 0.1.6
-  resolution: "@astrojs/vite-plugin-astro@npm:0.1.6"
+"@astrojs/vite-plugin-astro@npm:^0.1.8":
+  version: 0.1.8
+  resolution: "@astrojs/vite-plugin-astro@npm:0.1.8"
   dependencies:
     "@astrojs/compiler-rs": "npm:^0.6.0"
-    "@astrojs/internal-helpers": "npm:^0.14.0"
-    "@astrojs/runtime": "npm:^0.1.4"
+    "@astrojs/internal-helpers": "npm:^0.14.1"
+    "@astrojs/runtime": "npm:^0.1.5"
     common-ancestor-path: "npm:^2.0.0"
     devalue: "npm:^6.0.4"
     magic-string: "npm:^1.4.5"
-    rolldown: "npm:~1.4.0"
+    rolldown: "npm:~1.5.0"
     smol-toml: "npm:^1.9.1"
     zod: "npm:^4.6.7"
   peerDependencies:
     vite: ^8.3.3
-  checksum: 10c0/c9df7cd63b2f2dbb193abc927bb437b67c413668a64fa98cd39685a6eb9b4aa8a5d660431ba05298fc426e255b1e5997325a976339e2309d9c328ede444b7bab
+  checksum: 10c0/ed29256a9a64548872b04fddb5c9f5f423c8d45211b3c6223a645b601d438a5989a11508da2f199a074b62cf75f888d63a18dcc4ae9baf1874b7458a9eeb29e2
   languageName: node
   linkType: hard
 
@@ -1028,14 +1028,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.66.0":
-  version: 1.66.0
-  resolution: "@playwright/test@npm:1.66.0"
+"@playwright/test@npm:^1.66.1":
+  version: 1.66.1
+  resolution: "@playwright/test@npm:1.66.1"
   dependencies:
-    playwright: "npm:1.66.0"
+    playwright: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c0/506a1a4d4edced164783399aa92238cd71bca78ad8d420f29c2cdb4708ca670709e87f3ba31902fb9fc018060170d3fb0afc3e809531295cbdb92812ad853433
+  checksum: 10c0/4b1f0bb01762a97bd96c1d83e425a90537dd116ce0322439d1ba005525733cee1a05ab54f8a68f76b00a264ec5177e46b276028a6a002f7e2c31154afd61cb95
   languageName: node
   linkType: hard
 
@@ -1653,16 +1653,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"astro@npm:^7.5.2":
-  version: 7.5.2
-  resolution: "astro@npm:7.5.2"
+"astro@npm:^7.5.3":
+  version: 7.5.3
+  resolution: "astro@npm:7.5.3"
   dependencies:
     "@astrojs/compiler-rs": "npm:^0.6.0"
-    "@astrojs/internal-helpers": "npm:^0.14.0"
-    "@astrojs/markdown-satteri": "npm:^0.5.0"
-    "@astrojs/runtime": "npm:^0.1.4"
+    "@astrojs/internal-helpers": "npm:^0.14.1"
+    "@astrojs/markdown-satteri": "npm:^0.5.1"
+    "@astrojs/runtime": "npm:^0.1.5"
     "@astrojs/telemetry": "npm:^3.4.2"
-    "@astrojs/vite-plugin-astro": "npm:^0.1.6"
+    "@astrojs/vite-plugin-astro": "npm:^0.1.8"
     "@capsizecss/unpack": "npm:^4.0.1"
     "@clack/prompts": "npm:^1.9.0"
     "@oslojs/encoding": "npm:^1.1.0"
@@ -1720,7 +1720,7 @@ __metadata:
       optional: true
   bin:
     astro: ./bin/astro.mjs
-  checksum: 10c0/7745288cb04fdf445bf148387db9ad5195d0db873a752842d55eae58cc82483093526b103f01ddc3a3b85325cdaccaef718ad9c2e2d47bca837733e1998b7f60
+  checksum: 10c0/5f0ce48e4ac27b75db7c282274a441a66843460b1f6126dd71f9eae828742d977f049e80b234e5f5df584c51ad8e2bf18a30fcedec8012d991c4d934783d33a2
   languageName: node
   linkType: hard
 
@@ -2901,23 +2901,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright-core@npm:1.66.0"
+"playwright-core@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright-core@npm:1.66.1"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/10db7b6261ce140aed0be988c7d461e7c07b3d280f3a1c8b2c08c9fc8adb95ac3b4a211c6a43be1b84f2f373c9fff6a7d43c7df90dd08ae60dc2bdef99a1af5d
+  checksum: 10c0/756f1267b1f2d280dce04b21779852c4f39654f42da74270fa3123145a732c44077574f204f7bbc979e54fac8a75ebbf884372b5e1885f07fc2f763b66d55d9b
   languageName: node
   linkType: hard
 
-"playwright@npm:1.66.0":
-  version: 1.66.0
-  resolution: "playwright@npm:1.66.0"
+"playwright@npm:1.66.1":
+  version: 1.66.1
+  resolution: "playwright@npm:1.66.1"
   dependencies:
-    playwright-core: "npm:1.66.0"
+    playwright-core: "npm:1.66.1"
   bin:
     playwright: cli.js
-  checksum: 10c0/5d1747bb6f1a51cd0b684ee2f9cdd78c4146e166a9e2619066c66b14fbfc76d15faa4bd744c02ca16a3a9d4e4c39c1541e1d6cc84c37116dbaf25d6c68678932
+  checksum: 10c0/e1083bd9909303333a81b134ed51b11d0f8c8784cc3a5625103b0f7c0eb182bdd67802367c8270680de857e63dc52b809016d4a998f480c1ca8f1334bf112456
   languageName: node
   linkType: hard
 
@@ -3216,9 +3216,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"satori@npm:^0.67.0":
-  version: 0.67.0
-  resolution: "satori@npm:0.67.0"
+"satori@npm:^0.67.1":
+  version: 0.67.1
+  resolution: "satori@npm:0.67.1"
   dependencies:
     "@shuding/opentype.js": "npm:1.4.0-beta.0"
     css-background-parser: "npm:^0.1.0"
@@ -3230,7 +3230,7 @@ __metadata:
     linebreak: "npm:^1.1.0"
     parse-css-color: "npm:^0.2.1"
     postcss-value-parser: "npm:^4.2.0"
-  checksum: 10c0/86958f3cfffce360f1f96643142fcb9a1c50860755ae11f8e64829f5313b184fca0d63d6e80d373dd4a65164aae59c05bbe5b93e78018c8a3debcc3abb4c3f4f
+  checksum: 10c0/b9af68ee9f64c30ba7211f90ce92cde852639a440e506bec5dac0251b2b4e55e4169fed5ac145de97cf267b489454312ac09f1714c04289efe052280aed12513
   languageName: node
   linkType: hard
 
@@ -3306,12 +3306,12 @@ __metadata:
     "@emnapi/runtime": "npm:^1.11.3"
     "@fontsource/newsreader": "npm:^5.3.1"
     "@fontsource/public-sans": "npm:^5.3.1"
-    "@playwright/test": "npm:^1.66.0"
+    "@playwright/test": "npm:^1.66.1"
     "@types/node": "npm:^26.6.12"
-    astro: "npm:^7.5.2"
+    astro: "npm:^7.5.3"
     prettier: "npm:^3.10.3"
     prettier-plugin-astro: "npm:^1.1.2"
-    satori: "npm:^0.67.0"
+    satori: "npm:^0.67.1"
     sharp: "npm:^0.35.6"
     typescript: "npm:^6.0.3"
   languageName: unknown
@@ -3407,7 +3407,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"shiki@npm:^4.6.0, shiki@npm:^4.6.1":
+"shiki@npm:^4.6.1":
   version: 4.6.1
   resolution: "shiki@npm:4.6.1"
   dependencies:
