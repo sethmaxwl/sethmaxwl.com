@@ -20,8 +20,8 @@ function loadFont(file: string) {
 }
 
 const fontsPromise = Promise.all([
-  loadFont('@fontsource/newsreader/files/newsreader-latin-400-normal.woff'),
-  loadFont('@fontsource/public-sans/files/public-sans-latin-500-normal.woff'),
+  loadFont('@fontsource/newsreader/files/newsreader-latin-400-normal.woff2'),
+  loadFont('@fontsource/public-sans/files/public-sans-latin-500-normal.woff2'),
 ]);
 
 export const getStaticPaths = (async () => {
